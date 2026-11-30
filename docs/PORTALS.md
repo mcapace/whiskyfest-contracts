@@ -179,7 +179,9 @@ Overrides: `WHISKYFEST_FROM_*`, `WINE_SPECTATOR_FROM_*` / `NYWE_FROM_*`, `BIG_SM
 
 ## 8. Status digests (Kate / Jake / Susannah)
 
-Weekday emails at **9:00 AM, 1:00 PM, and 5:00 PM Eastern** summarize each portal’s pipeline for the product owner:
+> **Paused (Nov 30, 2026):** the 2026 events are over, so the scheduled send was removed from `vercel.json`. The route and code remain. To resume, add `{ "path": "/api/cron/product-status-digest", "schedule": "0 13,17,21 * * 1-5" }` back to `crons`.
+
+When scheduled, weekday emails (13:00, 17:00, 21:00 UTC) summarize each portal’s pipeline for the product owner:
 
 | Portal | Default recipient |
 |--------|-------------------|
